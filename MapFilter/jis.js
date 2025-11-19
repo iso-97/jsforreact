@@ -8,7 +8,3 @@ const names = ["Johhny", "Jack", "Jessica"];
     return name !== "Johhny"
 })*/
 
-
-
-
- 
